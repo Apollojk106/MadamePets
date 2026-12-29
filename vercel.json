@@ -43,23 +43,23 @@
   "rewrites": [
     {
       "source": "/jk/login",
-      "destination": "/api"
+      "destination": "/api/jk/login"
     },
     {
       "source": "/jk/logout",
-      "destination": "/api"
+      "destination": "/api/jk/logout"
     },
     {
       "source": "/jk/admin",
-      "destination": "/api"
+      "destination": "/api/jk/admin"
     },
     {
       "source": "/jk/admin/(.*)",
-      "destination": "/api"
+      "destination": "/api/jk/admin/$1"
     },
     {
       "source": "/api/(.*)",
-      "destination": "/api"
+      "destination": "/api/$1"
     }
   ],
   "redirects": [

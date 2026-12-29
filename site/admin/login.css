@@ -1,17 +1,17 @@
 /* Login Styles - Madame Pets */
 :root {
-  --login-bg: #FBF9F5;
+  --login-bg: #FAFAF7;
   --login-card: #FFFFFF;
-  --login-text: #1B1C1A;
-  --login-text-muted: #424943;
-  --login-border: #C2C8C1;
-  --login-primary: #34503E;
-  --login-primary-hover: #2D4235;
-  --login-danger: #BA1A1A;
-  --login-success: #16A34A;
-  --login-focus: #34503E;
-  --login-shadow: 0 4px 20px rgba(52,80,62,0.1);
-  --login-radius: 12px;
+  --login-text: #1B1B1B;
+  --login-text-muted: #6B7280;
+  --login-border: #E5E7EB;
+  --login-primary: #4F46E5;
+  --login-primary-hover: #4F46E5;
+  --login-danger: #EF4444;
+  --login-success: #10B981;
+  --login-focus: #4F46E5;
+  --login-shadow: 0 10px 40px rgba(79,70,229,0.15);
+  --login-radius: 16px;
 }
 
 * { box-sizing: border-box; }
@@ -23,20 +23,26 @@ body { margin: 0; font-family: 'Alegreya', serif; background: var(--login-bg); c
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2rem 1rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #F8FAFC 0%, #F1F5F9 100%);
 }
 
 .login-card {
   width: 100%;
-  max-width: 400px;
+  max-width: 440px;
   background: var(--login-card);
   border-radius: var(--login-radius);
   box-shadow: var(--login-shadow);
-  padding: 2.5rem 2rem;
+  padding: 3rem 2.5rem;
   border: 1px solid var(--login-border);
+  transition: box-shadow 0.3s ease;
 }
 
-.login-header { text-align: center; margin-bottom: 2rem; }
+.login-card:hover {
+  box-shadow: 0 20px 60px rgba(79,70,229,0.2);
+}
+
+.login-header { text-align: center; margin-botottom: 2rem; }
 .login-logo {
   display: inline-flex;
   align-items: center;

@@ -660,7 +660,18 @@
       await saveAll(true);
     });
 
-    document.getElementById("add-service-btn").addEventListener("click", function () {
+    document.getElementById("logout-btn").addEventListener("click", async function () {
+      try {
+        var res = await fetch("/jk/logout", {
+          method: "POST",
+          credentials: "include"
+        });
+        var data = await res.json();
+        window.location.href = data.redirect || "/jk/login";
+      } catch (e) {
+        window.location.href = "/jk/login";
+      }
+    });
       if (!Array.isArray(state.services)) state.services = [];
       state.services.push({
         tag: "Novo servico",

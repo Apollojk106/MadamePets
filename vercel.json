@@ -69,7 +69,22 @@
       "permanent": false
     },
     {
-      "source": "/admin/(.*)",
+      "source": "/admin/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/admin/index.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/admin/login.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/admin/conteudo.json",
       "destination": "/",
       "permanent": false
     },

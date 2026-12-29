@@ -132,11 +132,11 @@ async function handleApi(req, res, parsedUrl) {
   }
 
   // ROTAS PÚBLICAS
-  if (pathname === "/api/health") {
+  if (pathname === "/health") {
     return send(res, 200, { ok: true, ts: Date.now() });
   }
 
-  if (pathname === "/api/conteudo" && method === "GET") {
+  if (pathname === "/conteudo" && method === "GET") {
     try {
       const { data, etag } = await firestore.getConteudo();
       if (checkETag(req, etag)) {
@@ -150,7 +150,7 @@ async function handleApi(req, res, parsedUrl) {
     }
   }
 
-  if (pathname === "/api/cardapio" && method === "GET") {
+  if (pathname === "/cardapio" && method === "GET") {
     try {
       const { data, etag } = await firestore.getCardapio();
       if (checkETag(req, etag)) {
@@ -242,7 +242,7 @@ async function handleApi(req, res, parsedUrl) {
   }
 
   // API admin: conteúdo
-  if (pathname === "/api/conteudo" && method === "PUT") {
+  if (pathname === "/conteudo" && method === "PUT") {
     const check = auth.requireAuthWithOrigin(req, res);
     if (!check.ok) return send(res, check.status, { error: check.error });
 
@@ -287,7 +287,7 @@ async function handleApi(req, res, parsedUrl) {
   }
 
   // API admin: cardápio
-  if (pathname === "/api/cardapio" && method === "PUT") {
+  if (pathname === "/cardapio" && method === "PUT") {
     const check = auth.requireAuthWithOrigin(req, res);
     if (!check.ok) return send(res, check.status, { error: check.error });
 
@@ -301,7 +301,7 @@ async function handleApi(req, res, parsedUrl) {
   }
 
   // API admin: upload imagem
-  if (pathname === "/api/upload" && method === "POST") {
+  if (pathname === "/upload" && method === "POST") {
     const check = auth.requireAuthWithOrigin(req, res);
     if (!check.ok) return send(res, check.status, { error: check.error });
 
@@ -334,7 +334,7 @@ async function handleApi(req, res, parsedUrl) {
   }
 
   // API admin: delete imagem
-  if (pathname === "/api/delete-image" && method === "POST") {
+  if (pathname === "/delete-image" && method === "POST") {
     const check = auth.requireAuthWithOrigin(req, res);
     if (!check.ok) return send(res, check.status, { error: check.error });
 

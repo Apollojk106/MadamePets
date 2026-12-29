@@ -244,7 +244,7 @@
                   <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">location_on</span>
                   <div class="flex flex-col">
                     <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Endereco</span>
-                    <span id="contact-address" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rua Chapada de Minas, 03, São Paulo, Brazil 05734-090</span>
+                    <span id="contact-address" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rua Chapada de Minas, 03 - Vila Suzana, São Paulo - SP, 05734-020</span>
                   </div>
                 </div>
                 <div class="flex items-start gap-3">
@@ -266,20 +266,19 @@
           </div>
 
           <div class="lg:col-span-7 p-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center text-center gap-4 min-h-[280px]">
-            <span class="material-symbols-outlined text-light-primary text-display-lg" aria-hidden="true">map</span>
-            <div class="max-w-md flex flex-col gap-2">
-              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mapa da localizacao</h3>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                O mapa e carregado apenas quando voce clica abaixo, respeitando sua privacidade antes de qualquer conexao externa.
-              </p>
+            <div class="w-full max-w-3xl aspect-video rounded-md overflow-hidden border border-light-outline-variant">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.609195012321!2d-46.7479067!3d-23.6252731!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce540001ed8e0d%3A0x7d79803537b8a010!2sR.%20Chapada%20de%20Minas%2C%203%20-%20Vila%20Suzana%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005734-020!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa da Madame Pets - Rua Chapada de Minas, 3 - Vila Suzana, São Paulo - SP"
+                aria-label="Mapa da localização da Madame Pets">
+              </iframe>
             </div>
-            <button id="load-map-btn" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
-              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">near_me</span>
-              <span data-design-text-token="label-lg">Carregar mapa</span>
-            </button>
-            <p id="map-feedback" class="font-label text-label-sm text-light-primary hidden" data-design-text-token="label-sm">
-              Insira o endereco completo no painel administrativo para ativar a rota exata no Google Maps.
-            </p>
           </div>
         </div>
       </section>

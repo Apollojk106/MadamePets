@@ -11,7 +11,7 @@
   var DEFAULT_CONTENT = {
     storeName: "Madame Pets",
     whatsapp: "5511911919563",
-    address: "Rua Chapada de Minas, 03, São Paulo, Brazil 05734-090",
+    address: "Rua Chapada de Minas, 03 - Vila Suzana, São Paulo - SP, 05734-020",
     hours: "Segunda a sábado, 9h às 18h",
     instagram: "https://www.instagram.com/madamepet_s/",
     heroTitle: "Cuidado de verdade e amor em cada detalhe do banho e tosa",

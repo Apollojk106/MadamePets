@@ -105,8 +105,15 @@ function parseJsonBody(req) {
 }
 
 async function handleApi(req, res, parsedUrl) {
-  const pathname = parsedUrl.pathname;
+  let pathname = parsedUrl.pathname;
   const method = req.method;
+
+  // Vercel rewrites adicionam prefixo /api; remover para compatibilidade com rotas internas
+  if (pathname.startsWith("/api/")) {
+    pathname = pathname.slice(4); // remove "/api"
+  } else if (pathname === "/api") {
+    pathname = "/";
+  }
 
   // Helpers de cache
   function cacheHeaders(res, etag, isPublic = true) {

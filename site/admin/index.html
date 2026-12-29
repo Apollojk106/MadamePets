@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo | Madame Pets</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/webp" href="/images/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Cabecalho do Painel -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="/images/logo.webp" alt="Logo Madame Pets" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant">
+          <div class="flex flex-col">
+            <h1 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+              Painel Administrativo
+            </h1>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+              Edicao dos campos da pagina estatica Madame Pets
+            </span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <span id="save-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span>Pronto para editar</span>
+          </span>
+
+          <button id="reset-defaults-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Restaurar padrao</span>
+          </button>
+
+          <button id="save-all-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">save</span>
+            <span data-design-text-token="label-lg">Salvar alteracoes</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Conteudo Principal com Abas -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin py-8">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="flex flex-col gap-6">
+        <!-- Barra de Abas -->
+        <div role="tablist" aria-label="Secoes editaveis do site" class="flex flex-wrap items-center gap-2 border-b border-light-outline-variant pb-4">
+          <button role="tab" id="tab-geral" aria-selected="true" aria-controls="panel-geral" tabindex="0" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+            <span data-design-text-token="label-lg">Dados e Hero</span>
+          </button>
+
+          <button role="tab" id="tab-fotos-fixas" aria-selected="false" aria-controls="panel-fotos-fixas" tabindex="-1" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">image</span>
+            <span data-design-text-token="label-lg">Fotos fixas</span>
+          </button>
+
+          <button role="tab" id="tab-destaques" aria-selected="false" aria-controls="panel-destaques" tabindex="-1" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">format_list_numbered</span>
+            <span data-design-text-token="label-lg">Destaques 01 a 05</span>
+          </button>
+
+          <button role="tab" id="tab-servicos" aria-selected="false" aria-controls="panel-servicos" tabindex="-1" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">content_cut</span>
+            <span data-design-text-token="label-lg">Servicos</span>
+          </button>
+
+          <button role="tab" id="tab-galeria" aria-selected="false" aria-controls="panel-galeria" tabindex="-1" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_library</span>
+            <span data-design-text-token="label-lg">Dia a Dia</span>
+          </button>
+
+          <button role="tab" id="tab-faq" aria-selected="false" aria-controls="panel-faq" tabindex="-1" class="admin-tab inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">help</span>
+            <span data-design-text-token="label-lg">Duvidas e Versoes</span>
+          </button>
+        </div>
+
+        <!-- PAINEL 1: DADOS DA LOJA E HERO -->
+        <section role="tabpanel" id="panel-geral" aria-labelledby="tab-geral" class="admin-panel grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-5">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Informacoes da loja
+            </h2>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Nome exibido no site</span>
+              <input id="field-storeName" type="text" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Numero do WhatsApp</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg" aria-hidden="true">call</span>
+                <input id="field-whatsapp" type="tel" inputmode="numeric" placeholder="5511999999999" class="w-full pl-10 pr-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              </div>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Somente numeros com codigo do pais e DDD.</span>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Endereco completo</span>
+              <input id="field-address" type="text" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Horario de atendimento</span>
+              <input id="field-hours" type="text" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Link do Instagram</span>
+              <input id="field-instagram" type="url" placeholder="https://www.instagram.com/madamepet_s/" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+          </div>
+
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-5">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Textos da capa (Hero) e Sobre
+            </h2>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Titulo principal</span>
+              <input id="field-heroTitle" type="text" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Subtitulo da capa</span>
+              <textarea id="field-heroSubtitle" rows="3" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Texto do botao principal</span>
+              <input id="field-heroCtaLabel" type="text" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Texto da secao Sobre</span>
+              <textarea id="field-aboutText" rows="3" class="w-full px-4 py-2.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <!-- Fotos fixas: Logo, Hero 1, Hero 2, Cuidado -->
+        <section role="tabpanel" id="panel-fotos-fixas" aria-labelledby="tab-fotos-fixas" hidden class="admin-panel grid grid-cols-1 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Logo</h3>
+            <div class="flex flex-col items-center gap-2">
+              <img id="preview-logo" src="/images/logo.webp" alt="Logo" class="w-24 h-24 object-cover rounded-full border border-light-outline-variant">
+              <input type="file" data-fixed-slot="logo" accept="image/*" class="hidden file-input-fixed">
+              <button data-choose-fixed="logo" type="button" class="px-4 py-2 rounded-full border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">Escolher imagem</button>
+              <p class="text-xs text-light-on-surface-variant">Logo do cabeçalho e rodapé</p>
+            </div>
+          </div>
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Hero 1</h3>
+            <div class="flex flex-col items-center gap-2">
+              <img id="preview-hero-1" src="/images/hero-1.webp" alt="Hero 1" class="w-32 h-32 object-cover rounded-sm border border-light-outline-variant">
+              <input type="file" data-fixed-slot="hero_1" accept="image/*" class="hidden file-input-fixed">
+              <button data-choose-fixed="hero_1" type="button" class="px-4 py-2 rounded-full border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">Escolher imagem</button>
+              <p class="text-xs text-light-on-surface-variant">Foto principal da capa</p>
+            </div>
+          </div>
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Hero 2</h3>
+            <div class="flex flex-col items-center gap-2">
+              <img id="preview-hero-2" src="/images/hero-2.webp" alt="Hero 2" class="w-32 h-32 object-cover rounded-sm border border-light-outline-variant">
+              <input type="file" data-fixed-slot="hero_2" accept="image/*" class="hidden file-input-fixed">
+              <button data-choose-fixed="hero_2" type="button" class="px-4 py-2 rounded-full border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">Escolher imagem</button>
+              <p class="text-xs text-light-on-surface-variant">Segunda foto da capa</p>
+            </div>
+          </div>
+          <div class="p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Cuidado</h3>
+            <div class="flex flex-col items-center gap-2">
+              <img id="preview-cuidado" src="/images/cuidado.webp" alt="Cuidado" class="w-32 h-32 object-cover rounded-sm border border-light-outline-variant">
+              <input type="file" data-fixed-slot="cuidado" accept="image/*" class="hidden file-input-fixed">
+              <button data-choose-fixed="cuidado" type="button" class="px-4 py-2 rounded-full border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">Escolher imagem</button>
+              <p class="text-xs text-light-on-surface-variant">Foto da seção Cuidado completo</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAINEL 2: DESTAQUES 01 A 05 -->
+        <section role="tabpanel" id="panel-destaques" aria-labelledby="tab-destaques" hidden class="admin-panel flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Faixa de destaques numerados
+            </h2>
+          </div>
+          <div id="admin-highlights-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Renderizado via JS -->
+          </div>
+        </section>
+
+        <!-- PAINEL 3: SERVICOS -->
+        <section role="tabpanel" id="panel-servicos" aria-labelledby="tab-servicos" hidden class="admin-panel flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Servicos exibidos na pagina
+            </h2>
+            <button id="add-service-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Adicionar servico</span>
+            </button>
+          </div>
+          <div id="admin-services-list" class="flex flex-col gap-5">
+            <!-- Renderizado via JS -->
+          </div>
+        </section>
+
+        <!-- PAINEL 4: DIA A DIA (GALERIA) -->
+        <section role="tabpanel" id="panel-galeria" aria-labelledby="tab-galeria" hidden class="admin-panel flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Legendas e fotos do carrossel Nosso dia a dia
+            </h2>
+          </div>
+          <div id="admin-gallery-list" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Renderizado via JS -->
+          </div>
+        </section>
+
+        <!-- PAINEL 5: DUVIDAS FREQUENTES E VERSOES -->
+        <section role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" hidden class="admin-panel grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Perguntas frequentes (FAQ)
+              </h2>
+              <button id="add-faq-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+                <span data-design-text-token="label-lg">Nova pergunta</span>
+              </button>
+            </div>
+            <div id="admin-faq-list" class="flex flex-col gap-4">
+              <!-- Renderizado via JS -->
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 p-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Historico de versoes
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Cada salvamento cria um ponto de restauracao local para voltar ao conteudo anterior quando precisar.
+            </p>
+            <div id="versions-list" class="flex flex-col gap-2">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Nenhuma versao salva ainda.</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>

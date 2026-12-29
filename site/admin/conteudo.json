@@ -1,0 +1,103 @@
+{
+  "whatsapp": "5511911919563",
+  "hours": "Segunda a sábado, 9h às 18h",
+  "address": "Rua Chapada de Minas, 03, São Paulo, Brazil 05734-090",
+  "instagram": "https://www.instagram.com/madamepet_s/",
+  "services": [
+    {
+      "tag": "Higiene e bem-estar",
+      "title": "Banho completo e hidratacao",
+      "desc": "Limpeza profunda com xampus adequados ao tipo de pelo, escovacao cuidadosa, corte de unhas e secagem silenciosa para manter a pelagem macia e saudavel.",
+      "waMessage": "Ola, gostaria de agendar um banho completo na Madame Pets.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/servico_1392a73b92408ceb.webp",
+      "alt": "Spitz Alemao caramelo com laco rosa apos banho na Madame Pets"
+    },
+    {
+      "tag": "Acabamento artesanal",
+      "title": "Tosa na tesoura e higienica",
+      "desc": "Modelagem sob medida para racas de pelo longo ou duplo, mantendo o caimento natural, patinhas arredondadas e conforto termico.",
+      "waMessage": "Ola, quero saber os horarios para tosa na tesoura na Madame Pets.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/servico_4312e118f78903f6.webp",
+      "alt": "Spitz com tosa bebe e gravata borboleta preta na Madame Pets"
+    },
+    {
+      "tag": "Loja e nutricao",
+      "title": "Pet shop, racoes e acessorios",
+      "desc": "Selecao de racoes, petiscos naturais, coleiras e acessorios escolhidos para complementar a rotina de cuidados em casa.",
+      "waMessage": "Ola, gostaria de consultar produtos e racoes disponiveis na Madame Pets.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/servico_69a94df89eaca5b4.webp",
+      "alt": "Shih Tzu com gravata verde menta na loja Madame Pets"
+    }
+  ],
+  "hero_1": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/hero_1_1749b8e00a2a99ed.webp",
+  "hero_2": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/hero_2_08685b62de4eb44a.webp",
+  "faqs": [
+    {
+      "q": "Preciso agendar horario antes de levar meu pet?",
+      "a": "Sim. Trabalhamos com horario marcado pelo WhatsApp para evitar espera e garantir um ambiente tranquilo."
+    },
+    {
+      "q": "Voces atendem caeszinhos de pelo longo como Spitz e Shih Tzu?",
+      "a": "Sim. Temos experiencia diaria com pelagem dupla e longa, usando tecnicas de desembolo sem puxar e tosa na tesoura."
+    },
+    {
+      "q": "Como funciona o cuidado com os ouvidos durante o banho?",
+      "a": "Protegemos o canal auditivo antes de molhar e fazemos a higienizacao externa suave. Caso notemos vermelhidao ou excesso de cera, avisamos voce na hora."
+    },
+    {
+      "q": "Posso escolher o laco ou a bandana do meu pet?",
+      "a": "Claro. Nossos acessorios sao selecionados na entrega ou conforme o tema da semana."
+    }
+  ],
+  "highlights": [
+    {
+      "num": "01",
+      "title": "Banho relaxante",
+      "desc": "Agua morna e produtos suaves para pele sensivel."
+    },
+    {
+      "num": "02",
+      "title": "Tosa na tesoura",
+      "desc": "Acabamento delicado para cada raca."
+    },
+    {
+      "num": "03",
+      "title": "Ouvidos e pele",
+      "desc": "Atencao preventiva durante cada atendimento."
+    },
+    {
+      "num": "04",
+      "title": "Lacos e estilo",
+      "desc": "Detalhes artesanais preparados com carinho."
+    },
+    {
+      "num": "05",
+      "title": "Hora marcada",
+      "desc": "Sem filas nem espera para o seu pet."
+    }
+  ],
+  "heroCtaLabel": "Agendar banho pelo WhatsApp",
+  "cuidado": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/cuidado_e55053537c0d6f8c.webp",
+  "logo": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/logo_6d6f6f31206d51e2.webp",
+  "storeName": "Madame Pets",
+  "heroTitle": "Cuidado de verdade e amor em cada detalhe do banho e tosa",
+  "aboutText": "Na Madame Pets, cada pet recebe carinho desde a chegada ate a entrega. Cuidamos da higiene, dos lacos e do bem-estar com a mesma dedicacao que voce tem em casa.",
+  "heroSubtitle": "Atendimento individualizado com hora marcada para manter a saude da pele, o bem-estar e a alegria do seu melhor amigo.",
+  "gallery": [
+    {
+      "caption": "Banho e secagem ao sol com bandana e sorriso garantido.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/galeria_7927adc595ab9078.webp",
+      "alt": "Spitz Alemao branco sorrindo apos banho na Madame Pets"
+    },
+    {
+      "caption": "Borboletas coloridas e laco delicado para sair desfilando.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/galeria_8a5c11326d88c766.webp",
+      "alt": "Pet com laco rosa e borboletas sorrindo na Madame Pets"
+    },
+    {
+      "caption": "Finalizacao com lacos e brilho para sair desfilando.",
+      "image": "https://xwlqijyhwipcqhszlbot.supabase.co/storage/v1/object/public/MadamePets/galeria_3d0e2fd5a2a9cc52.webp",
+      "alt": "Spitz creme com laco vermelho brilhante na Madame Pets"
+    }
+  ]
+}

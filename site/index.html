@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madame Pets | Petshop, Banho e Tosa</title>
+  <meta name="description" content="Madame Pets. Petshop, banho e tosa com atendimento gentil, cuidado com pele e ouvidos e horario marcado pelo WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/webp" href="/images/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Barra superior de status e endereco -->
+    <div class="hidden md:block bg-light-primary text-light-on-primary">
+      <div class="max-w-6xl mx-auto px-page-margin py-2 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="inline-block w-2 h-2 rounded-full bg-light-secondary-container" aria-hidden="true"></span>
+          <span id="store-status-text" class="font-label text-label-sm text-light-on-primary" data-design-text-token="label-sm">
+            Segunda a sábado, 9h às 18h
+          </span>
+        </div>
+        <div class="flex items-center gap-4">
+          <span id="topbar-address" class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">
+            Rua Chapada de Minas, 03, São Paulo, Brazil 05734-090
+          </span>
+          <a id="topbar-ig" href="https://www.instagram.com/madamepet_s/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-light-on-primary underline underline-offset-2 hover:text-light-secondary-container">
+            @madamepet_s
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cabecalho principal -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-3 flex items-center justify-between gap-6">
+        <a href="#inicio" class="flex items-center gap-3 group">
+          <img src="/images/logo.webp" alt="Logo Madame Pets" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant">
+          <div class="flex flex-col">
+            <span id="brand-name" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Madame Pets</span>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Petshop e Banho e Tosa</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegacao principal" class="hidden md:flex items-center gap-6">
+          <a href="#servicos" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Servicos</a>
+          <a href="#cuidado-completo" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Banho e Tosa</a>
+          <a href="#dia-a-dia" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Dia a Dia</a>
+          <a href="#duvidas" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Duvidas</a>
+          <a href="#como-chegar" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contato</a>
+        </nav>
+
+        <a id="header-whatsapp-btn" href="https://wa.me/5511911919563?text=Ola%2C%20gostaria%20de%20agendar%20um%20horario%20na%20Madame%20Pets." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span class="sm:hidden" data-design-text-token="label-lg">Agendar</span>
+          <span class="hidden sm:inline" data-design-text-token="label-lg">Agendar no WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO: foto real em tela cheia com vinheta escura, sem mascotes ou enfeites -->
+      <section id="inicio" class="relative w-full min-h-[580px] lg:min-h-[680px] flex items-end overflow-hidden bg-light-on-surface">
+        <div class="absolute inset-0">
+          <img id="hero-img-1" src="/images/hero-1.webp" alt="Dois Spitz Alemaes com gravatas vermelhas apos atendimento na Madame Pets" class="hero-slide absolute inset-0 w-full h-full object-cover object-[50%_22%] opacity-100">
+          <img id="hero-img-2" src="/images/hero-2.webp" alt="Dois Spitz Alemaes com gravatas comemorativas na Madame Pets" class="hero-slide absolute inset-0 w-full h-full object-cover object-[50%_22%] opacity-0">
+          <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/85 via-light-on-surface/35 to-light-on-surface/15" aria-hidden="true"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-6xl mx-auto px-page-margin py-14 lg:py-20">
+          <div class="max-w-2xl flex flex-col gap-5">
+            <h1 id="hero-title" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+              Cuidado de verdade e amor em cada detalhe do banho e tosa
+            </h1>
+            <p id="hero-subtitle" class="font-body text-body-lg text-light-on-primary/90 max-w-prose text-pretty" data-design-text-token="body-lg">
+              Atendimento individualizado com hora marcada para manter a saude da pele, o bem-estar e a alegria do seu melhor amigo.
+            </p>
+            <div class="pt-2 flex flex-wrap items-center gap-4">
+              <a id="hero-cta-btn" href="https://wa.me/5511911919563?text=Ola%2C%20quero%20agendar%20um%20banho%20na%20Madame%20Pets." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
+                <span id="hero-cta-label" data-design-text-token="label-lg">Agendar banho pelo WhatsApp</span>
+              </a>
+              <a href="#servicos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg">Conhecer servicos</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. FAIXA DE DESTAQUES NUMERADOS (01 a 05) -->
+      <section aria-label="Diferenciais da Madame Pets" class="bg-light-surface-container-low border-b border-light-outline-variant py-12">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div id="highlights-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 items-stretch">
+            <!-- Preenchido via script com os dados padrao ou do painel -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SERVICOS EM BLOCOS ALTERNADOS -->
+      <section id="servicos" class="py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-12">
+          <div class="max-w-2xl flex flex-col gap-3">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Servicos pensados para o conforto do seu pet
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Cada atendimento respeita o temperamento, o tipo de pelagem e as necessidades de pele e ouvidos de cada animal.
+            </p>
+          </div>
+
+          <div id="services-list" class="flex flex-col gap-14">
+            <!-- Blocos alternados renderizados via script -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SECAO DEDICADA: BANHO, TOSA E CUIDADO PREVENTIVO -->
+      <section id="cuidado-completo" class="py-section bg-light-surface-container">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <img src="/images/cuidado.webp" alt="Cachorro feliz com bandana apos atendimento na Madame Pets" class="w-full h-[420px] object-cover rounded-lg border border-light-outline-variant" loading="lazy">
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">
+                Saude da pele e bem-estar completo
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Observamos cada detalhe alem da estetica
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Durante o banho, nossa equipe observa sinais na pele, patas e ouvidos para avisar voce sobre qualquer sensibilidade, excesso de cera ou irritacao antes que vire um incomodo maior.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-stretch">
+              <div class="p-5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-2">
+                <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">water_drop</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Secagem protegida</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Protecao auricular adequada e temperatura controlada para evitar umidade acumulada.
+                </p>
+              </div>
+              <div class="p-5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-2">
+                <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">favorite</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Manejo paciente</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Sem pressa e sem gaiolas apertadas, respeitando o ritmo de filhotes, idosos e portes variados.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SOBRE A MADAME PETS -->
+      <section class="py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div class="rounded-lg bg-light-primary-container text-light-on-primary-container p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 flex flex-col gap-4">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">
+                Atendimento de quem ama animais de verdade
+              </h2>
+              <p id="about-text" class="font-body text-body-lg text-light-on-primary-container text-pretty max-w-prose" data-design-text-token="body-lg">
+                Na Madame Pets, cada pet recebe carinho desde a chegada ate a entrega. Cuidamos da higiene, dos lacos e do bem-estar com a mesma dedicacao que voce tem em casa.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex lg:justify-end">
+              <a id="about-whatsapp-btn" href="https://wa.me/5511911919563?text=Ola%2C%20quero%20tirar%20uma%20duvida%20com%20a%20Madame%20Pets." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Conversar com a equipe</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CARROSSEL NOSSO DIA A DIA -->
+      <section id="dia-a-dia" class="py-section bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">
+                Direto do @madamepet_s
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Nosso dia a dia
+              </h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="carousel-prev" type="button" aria-label="Foto anterior" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+              </button>
+              <button id="carousel-next" type="button" aria-label="Proxima foto" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Cards da galeria preenchidos via script -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. PERGUNTAS FREQUENTES (FAQ) -->
+      <section id="duvidas" class="py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Duvidas frequentes
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Respostas diretas sobre agendamento, banho, tosa e cuidados especiais antes da visita.
+            </p>
+          </div>
+          <div class="lg:col-span-7">
+            <div id="faq-list" data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-3">
+              <!-- Perguntas preenchidas via script -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. COMO CHEGAR E CONTATO (Mapa com carregamento apenas ao clique - LGPD) -->
+      <section id="como-chegar" class="py-section bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-5 p-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Visite a Madame Pets
+              </h2>
+              <div class="flex flex-col gap-3">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Endereco</span>
+                    <span id="contact-address" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rua Chapada de Minas, 03, São Paulo, Brazil 05734-090</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col">
+                    <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Horario de atendimento</span>
+                    <span id="contact-hours" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Segunda a sábado, 9h às 18h</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <a id="contact-whatsapp-btn" href="https://wa.me/5511911919563?text=Ola%2C%20quero%20agendar%20na%20Madame%20Pets." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Agendar horario</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 p-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center justify-center text-center gap-4 min-h-[280px]">
+            <span class="material-symbols-outlined text-light-primary text-display-lg" aria-hidden="true">map</span>
+            <div class="max-w-md flex flex-col gap-2">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Mapa da localizacao</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                O mapa e carregado apenas quando voce clica abaixo, respeitando sua privacidade antes de qualquer conexao externa.
+              </p>
+            </div>
+            <button id="load-map-btn" type="button" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">near_me</span>
+              <span data-design-text-token="label-lg">Carregar mapa</span>
+            </button>
+            <p id="map-feedback" class="font-label text-label-sm text-light-primary hidden" data-design-text-token="label-sm">
+              Insira o endereco completo no painel administrativo para ativar a rota exata no Google Maps.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodape publico (sem link do painel admin, conforme regra da arquitetura) -->
+    <footer class="bg-light-on-surface text-light-surface py-10">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <img src="/images/logo.webp" alt="Madame Pets" class="w-10 h-10 rounded-full object-cover">
+          <div class="flex flex-col">
+            <span id="footer-brand" class="font-headline text-title-md text-light-surface" data-design-text-token="title-md">Madame Pets</span>
+            <span class="font-label text-label-sm text-light-outline-variant" data-design-text-token="label-sm">Petshop, Banho e Tosa</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6">
+          <a id="footer-ig" href="https://www.instagram.com/madamepet_s/" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-surface hover:text-light-secondary-container">
+            Instagram @madamepet_s
+          </a>
+          <button id="open-privacy-btn" type="button" class="font-label text-label-lg text-light-outline-variant underline underline-offset-4 hover:text-light-surface">
+            Politica de Privacidade
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal simples de Politica de Privacidade -->
+    <div id="privacy-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/60 flex items-center justify-center p-4">
+      <div class="bg-light-surface-container-lowest text-light-on-surface rounded-md border border-light-outline-variant max-w-lg w-full p-6 flex flex-col gap-4">
+        <div class="flex items-center justify-between gap-4">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Politica de Privacidade</h2>
+          <button id="close-privacy-btn" type="button" aria-label="Fechar" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Este site nao utiliza cookies de rastreamento ou publicidade. Ao clicar nos botoes de agendamento, voce e direcionado para conversar diretamente pelo WhatsApp com a equipe da Madame Pets.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/index.js" defer></script>
+</body>
+</html>

@@ -11,3 +11,5 @@ node_modules
 *.log
 .DS_Store
 service-account.json
+site/*.js
+site/*.map
